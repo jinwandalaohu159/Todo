@@ -1,0 +1,18 @@
+{
+  "todos": [
+    {
+      "id": "e35111ee-2058-4d6f-9d57-4691f58dc395",
+      "title": "今晚吃药",
+      "startDate": "2026-02-01",
+      "priority": "important",
+      "completed": true,
+      "createdAt": "2026-02-01T19:57:23.744275",
+      "updatedAt": "2026-02-01T11:57:56.309Z",
+      "description": "记得按时服药"
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "lastUpdated": "2026-02-01T11:57:56.332Z"
+  }
+}

@@ -1,0 +1,104 @@
+:root {
+  /* 极简木质风格 - 温暖自然色调 */
+  --color-bg-primary: #FFFBF7;
+  --color-bg-secondary: #FFF8F0;
+  --color-bg-tertiary: #FDF6EC;
+  --color-bg-elevated: #FFFFFF;
+
+  /* 木质色调系统 */
+  --wood-light: #E8DDD4;
+  --wood-medium: #D4C4B0;
+  --wood-warm: #C9B896;
+  --wood-dark: #A89070;
+  --wood-accent: #8B7355;
+
+  /* 文字层次 */
+  --color-text-primary: #3E2723;
+  --color-text-secondary: #6D4C41;
+  --color-text-tertiary: #A1887F;
+  --color-text-disabled: #D7CCC8;
+
+  /* 精致边框系统 */
+  --color-border-subtle: rgba(139, 115, 85, 0.08);
+  --color-border-default: rgba(139, 115, 85, 0.15);
+  --color-border-strong: rgba(139, 115, 85, 0.3);
+
+  /* 优先级色彩 - 更精致的色系 */
+  --color-priority-urgent: #DC2626;
+  --color-priority-urgent-bg: #FEF2F2;
+  --color-priority-urgent-border: #FECACA;
+
+  --color-priority-important: #D97706;
+  --color-priority-important-bg: #FFFBEB;
+  --color-priority-important-border: #FDE68A;
+
+  --color-priority-normal: #78716C;
+  --color-priority-normal-bg: #F5F5F4;
+  --color-priority-normal-border: #E7E5E4;
+
+  /* 状态色彩 */
+  --color-success: #059669;
+  --color-success-bg: #ECFDF5;
+
+  /* 精致阴影系统 */
+  --shadow-xs: 0 1px 2px rgba(62, 39, 35, 0.04);
+  --shadow-sm: 0 1px 3px rgba(62, 39, 35, 0.06), 0 1px 2px rgba(62, 39, 35, 0.04);
+  --shadow-md: 0 4px 8px rgba(62, 39, 35, 0.08), 0 2px 4px rgba(62, 39, 35, 0.04);
+  --shadow-lg: 0 12px 24px rgba(62, 39, 35, 0.1), 0 4px 8px rgba(62, 39, 35, 0.04);
+  --shadow-xl: 0 20px 40px rgba(62, 39, 35, 0.12), 0 8px 16px rgba(62, 39, 35, 0.06);
+  --shadow-inner: inset 0 2px 4px rgba(62, 39, 35, 0.03);
+
+  /* 木质感内阴影 */
+  --shadow-wood: inset 0 1px 0 rgba(255, 255, 255, 0.6), inset 0 -1px 0 rgba(0, 0, 0, 0.04), 0 1px 2px rgba(62, 39, 35, 0.06);
+
+  /* 精致圆角系统 */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  /* 间距系统 */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-2xl: 32px;
+
+  /* 字体大小 */
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-lg: 18px;
+  --text-xl: 20px;
+  --text-2xl: 28px;
+  --text-3xl: 36px;
+}
+
+/* 木质纹理背景 */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 2px,
+      rgba(139, 115, 85, 0.02) 2px,
+      rgba(139, 115, 85, 0.02) 4px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      rgba(139, 115, 85, 0.015) 2px,
+      rgba(139, 115, 85, 0.015) 4px
+    );
+  pointer-events: none;
+  z-index: 0;
+}

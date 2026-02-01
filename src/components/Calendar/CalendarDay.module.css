@@ -1,0 +1,74 @@
+.day {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: var(--color-bg-primary);
+  cursor: pointer;
+  border-radius: var(--radius-md);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: var(--shadow-xs);
+}
+
+.day:hover {
+  background: var(--color-bg-tertiary);
+  transform: scale(1.05);
+  box-shadow: var(--shadow-sm);
+}
+
+.dayNumber {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--color-text-primary);
+  transition: all 0.2s ease;
+}
+
+.otherMonth {
+  opacity: 0.4;
+}
+
+.otherMonth .dayNumber {
+  color: var(--color-text-tertiary);
+}
+
+.today {
+  background: linear-gradient(135deg, var(--wood-light) 0%, var(--wood-medium) 100%);
+  box-shadow: var(--shadow-md), var(--shadow-wood);
+}
+
+.today .dayNumber {
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.selected {
+  background: var(--wood-accent);
+  box-shadow: var(--shadow-lg), var(--shadow-wood);
+  transform: scale(1.05);
+}
+
+.selected .dayNumber {
+  font-weight: 600;
+  color: white;
+}
+
+.dot {
+  position: absolute;
+  bottom: 8px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.dotIncomplete {
+  background: var(--color-priority-urgent);
+}
+
+.dotComplete {
+  background: var(--wood-medium);
+}
